@@ -1,0 +1,4 @@
+node_modules/
+history.db
+.env
+npm-debug.log*

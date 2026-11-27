@@ -1,0 +1,15 @@
+{
+  "name": "quote-generator",
+  "version": "1.0.0",
+  "description": "Quote Generator with History - fetches random quotes from an external API and saves history in a database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

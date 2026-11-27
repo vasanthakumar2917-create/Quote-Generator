@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quote Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <button id="historyToggleBtn" class="history-icon-btn" title="View History">
+    🕘 History
+  </button>
+
+  <main class="container">
+    <h1>Quote Generator</h1>
+
+    <div class="quote-card" id="quoteCard">
+      <p class="quote-text" id="quoteText">Click "New Quote" to get started ✨</p>
+      <p class="quote-author" id="quoteAuthor"></p>
+    </div>
+
+    <button id="newQuoteBtn" class="new-quote-btn">New Quote</button>
+
+    <p id="statusMsg" class="status-msg"></p>
+  </main>
+
+  <!-- History side panel -->
+  <div id="historyOverlay" class="history-overlay"></div>
+  <aside id="historyPanel" class="history-panel">
+    <div class="history-header">
+      <h2>History</h2>
+      <button id="closeHistoryBtn" class="close-btn">&times;</button>
+    </div>
+    <button id="clearHistoryBtn" class="clear-history-btn">Clear History</button>
+    <ul id="historyList" class="history-list"></ul>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
